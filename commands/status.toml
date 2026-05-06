@@ -1,0 +1,4 @@
+[command]
+name = "brain-status"
+description = "Check brain sync status (local data, remote state, last sync)"
+prompt = "Use the brain_sync_status tool to show me the current sync status. Include local data counts, remote repository state, and when the last sync happened."

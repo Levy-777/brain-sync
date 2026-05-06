@@ -1,0 +1,4 @@
+[command]
+name = "brain-push"
+description = "Push your Antigravity brain (KIs, artifacts, extensions) to GitHub"
+prompt = "Use the brain_sync_push tool to sync my local knowledge items, conversation artifacts, and extension manifest to GitHub. Show me a summary of what was synced."

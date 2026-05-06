@@ -1,0 +1,31 @@
+{
+  "name": "brain-sync",
+  "version": "1.0.0",
+  "description": "Sync your Antigravity brain (KIs, artifacts, extensions) to GitHub for cross-machine portability",
+  "main": "dist/server.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/server.js"
+  },
+  "keywords": [
+    "gemini-cli-extension",
+    "antigravity",
+    "brain-sync",
+    "github",
+    "mcp"
+  ],
+  "author": "Levy",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "octokit": "^4.1.2",
+    "dotenv": "^16.4.7",
+    "glob": "^11.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}

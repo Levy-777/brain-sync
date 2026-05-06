@@ -1,0 +1,4 @@
+[command]
+name = "brain-pull"
+description = "Pull and restore your Antigravity brain from GitHub"
+prompt = "Use the brain_sync_pull tool to download and restore my knowledge items, conversation artifacts, and extension manifest from GitHub. Show me what was restored and any extensions I need to reinstall."

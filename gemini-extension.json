@@ -1,0 +1,13 @@
+{
+  "name": "brain-sync",
+  "version": "1.0.0",
+  "description": "Sync your Antigravity brain (KIs, artifacts, extensions) to GitHub for cross-machine portability",
+  "mcpServers": {
+    "brain-sync": {
+      "command": "node",
+      "args": ["${extensionPath}${/}dist${/}server.js"],
+      "cwd": "${extensionPath}"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
